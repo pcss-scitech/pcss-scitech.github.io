@@ -2,7 +2,9 @@
 
 # SciTech at Port Credit Secondary School
 
-Welcome to **SciTech at Port Credit Secondary School** – a dynamic Regional Learning Choices Program (RLCP) for students who are passionate about **Science, Technology, Engineering, and Mathematics (STEM)**.
+Welcome to **SciTech at Port Credit Secondary School** – a dynamic Regional Learning Choices Program (RLCP) for students who are passionate about **Science, Technology, Engineering, and Mathematics (STEM)**.  Scitech is a great program for everyone!
+
+![image](https://picsum.photos/536/354)
 
 ## What is SciTech?
 
